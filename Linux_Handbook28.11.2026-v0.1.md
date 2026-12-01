@@ -5,7 +5,7 @@ This handbook aims to show you commands for your distro or for the terminal if y
 ## General Knowledge:
 
 1.  Never type `sudo rm -rf / --no-preserve-root`, because this will remove everything in your root folder (that's your entire hard drive, every piece of data *will* be lost).
-2.  Instead you can use `rm -r` to **r**ecursively remove files in a folder, including the folder. Example usage is: `rm -r your/target/folder`. For normal files you can just use `rm`.
+2.  Instead you can use `rm -r` to **r**ecursively remove files in a folder, including the folder. Example usage is: `rm -r your/target/folder`. For normal files you can just use `rm` (e.g. `rm example.txt`).
 3.  For copying and pasting use `CTRL + SHIFT + C/V`. You can change your terminal settings to just use `CTRL + C/V`. Normally this is limited to your terminal, so you can still use `CTRL + C/V` everywhere else.
 4.  There is also a another copy function that only saves the last selection you marked. You can insert the last selection by clicking your mouse wheel.
 5.  `.sh` files are the Linux equivalent to Windows Batch files.
@@ -122,4 +122,9 @@ An immutable OS is a OS that locks some files in `read-only`, so that you can't 
 ## Related links:
 
 Nexora Website by @mrdatenschutz -> [Nexora](https://mrdatenschutz.github.io/Nexora/index.html)
+
 share.io organization -> [share-io](https://github.com/share-io)
+
+## Credits
+
+This handbook was first written by @CookieFischi and then corrected and redesigned by @pattycoder01.
